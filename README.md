@@ -4,12 +4,11 @@
 
 > **[→ Open the Live Demo](#)** *(add GitHub Pages URL)*
 > Runs out of the box as a static web app (no backend required) and automatically connects to the local Sails API if available on `localhost:1337`.
-
 ---
 
 ## Why I built this
 I refreshed the UI of of the app I had built as the capstone project for my Udacity Mobile Web Specialist Nanodegree
-**[→ Capstone project](#https://github.com/tatiana-passarella/my-progressive-web-app)** 
+> **[→ Capstone project](#https://github.com/tatiana-passarella/my-progressive-web-app)**
 focused on building a responsive, accessible, offline-capable web application from scratch using Service Workers, IndexedDB, and Background Sync.
 
 This version doesn't require that visitor spin up a Node/Sails server or provide a Google Maps API key and I decoupled the data layer:
