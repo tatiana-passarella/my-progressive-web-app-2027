@@ -58,7 +58,7 @@ This 2027 version doesn't require that visitor spin up a Node/Sails server or pr
 Built with **HTML5, Bootstrap 5.3, Bootstrap Icons, Leaflet 1.9, Vanilla ES6+ JavaScript, IndexedDB (`idb`), and a custom Service Worker**—all vendor libraries are bundled locally under `frontend/vendor/` with no build step required.
 
 ```text
-my-progressive-web-app-2026/
+my-progressive-web-app-2027/
 ├── README.md
 ├── frontend/
 │   ├── index.html               # Home: hero, filters, restaurant grid & sticky map
