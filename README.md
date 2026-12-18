@@ -8,8 +8,11 @@
 ---
 
 ## Why I built this
-I refreshed the UI of of the app I had built as the capstone project for my **Udacity Mobile Web Specialist Nanodegree** 
-**[→ Capstone project](#https://github.com/tatiana-passarella/my-progressive-web-app)** focused on building a responsive, accessible, offline-capable web application from scratch using Service Workers, IndexedDB, and Background Sync.This version doesn't require that visitor spin up a Node/Sails server or provide a Google Maps API key and I decoupled the data layer:
+I refreshed the UI of of the app I had built as the capstone project for my Udacity Mobile Web Specialist Nanodegree
+**[→ Capstone project](#https://github.com/tatiana-passarella/my-progressive-web-app)** 
+focused on building a responsive, accessible, offline-capable web application from scratch using Service Workers, IndexedDB, and Background Sync.
+
+This version doesn't require that visitor spin up a Node/Sails server or provide a Google Maps API key and I decoupled the data layer:
 - **Zero-setup demo mode:** Ships with static JSON data exported from the original database, while keeping `IndexedDB`, `localStorage`, and the optional `localhost:1337` API integration intact.
 - **Open map stack:** Replaced the key-gated Google Maps embed with **Leaflet + OpenStreetMap** and custom markers.
 - **Editorial Bootstrap 5 UI:** Rebuilt the interface with a warm paper-and-crimson palette, responsive grid, accessible star-rating form, and live online/offline status feedback.
