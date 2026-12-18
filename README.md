@@ -39,7 +39,7 @@ This 2027 version doesn't require that visitor spin up a Node/Sails server or pr
 
 1. **My Original Udacity Nanodegree Build (2018)**
    Implemented responsive images (`_s`, `_m`, full-size `srcset`), Service Worker caching, IndexedDB persistence, Background Sync for offline reviews, and accessibility/Lighthouse audits against Udacity's local Sails backend.
-2. **2026 UI Redesign & Standalone Edition**
+2. **2027 UI Redesign & Standalone Edition**
    Migrated the layout and components to **Bootstrap 5.3 + Bootstrap Icons**, swapped Google Maps for **Leaflet + OpenStreetMap**, added static JSON fallback (`data/restaurants.json`, `data/reviews.json`) with `localStorage` persistence for favorites/reviews, and bundled vendor assets locally so the entire app works offline.
 
 ---
